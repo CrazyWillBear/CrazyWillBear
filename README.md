@@ -27,4 +27,4 @@ I'm 21, studying Computer Science & Engineering (minor in Philosophy) at Bucknel
 > "The world is my representation."
 > — *The World as Will and Representation*, Arthur Schopenhauer
 
-![Metrics](https://github.com/CrazyWillBear/CrazyWillBear/blob/main/github-metrics.svg)
+![Metrics](github-metrics.svg)
