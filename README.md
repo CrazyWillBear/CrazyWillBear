@@ -4,7 +4,7 @@ I'm 21, studying Computer Science & Engineering (minor in Philosophy) at Bucknel
 
 ## What I'm building
 
-- **[Cogito](https://cogito.williamchastain.com)** (live): a full-stack AI philosophy research agent. It searches a 1.7M-embedding corpus of philosophy texts through six MCP research servers and synthesizes cited, evidence-backed answers.
+- **[Cogito](https://cogito.williamchastain.com)** (live): a full-stack AI philosophy research agent. It searches a 1.7M-embedding corpus of philosophy texts and synthesizes cited, evidence-backed answers.
 - **[Chief](https://github.com/CrazyWillBear/chief)**: a personal agent that runs on your own machine and can edit its own code. I call it the "Arch Linux of agents".
 - **[my-dotclaude](https://github.com/CrazyWillBear/my-dotclaude)**: my Claude Code setup, including an autonomous software development swarm.
 
